@@ -1,4 +1,4 @@
-### Hi, I'm Imtiaz
+### Hello World, I'm Imtiaz
 
 Second-year Computer Science student at UCL and PETRONAS scholar. I mostly build backend systems in Java and Python, and I'm looking for a software engineering internship for summer 2027 (London, Malaysia or remote).
 
