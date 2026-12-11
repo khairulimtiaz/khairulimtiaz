@@ -12,5 +12,6 @@ Second-year Computer Science student at UCL and PETRONAS scholar. I mostly build
 - [ipad-clipboard-bridge](https://github.com/khairulimtiaz/ipad-clipboard-bridge): one-tap iPad screenshot to the Windows clipboard, via a token-authenticated Python HTTP service and an iOS Shortcut
 - [patient-records-webapp](https://github.com/khairulimtiaz/patient-records-webapp): Java MVC web app with Servlets, JSP and embedded Tomcat
 - [StudentBudget](https://github.com/khairulimtiaz/StudentBudget): envelope-budgeting desktop app in Python, built by a team of 4
+- [Syntium](https://github.com/Amirulhakimi646/Syntium): 2nd place at the Hackinsan 24-hour hackathon (2024), a Gen Z insurance product built in a team of 4. I built the claims portal front end in HTML, CSS and JavaScript
 
 Java · Python · C 
