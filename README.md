@@ -13,4 +13,4 @@ Second-year Computer Science student at UCL and PETRONAS scholar. I mostly build
 - [patient-records-webapp](https://github.com/khairulimtiaz/patient-records-webapp): Java MVC web app with Servlets, JSP and embedded Tomcat
 - [StudentBudget](https://github.com/khairulimtiaz/StudentBudget): envelope-budgeting desktop app in Python, built by a team of 4
 
-Java · Python · C · [LinkedIn](https://www.linkedin.com/in/khairul-imtiaz-hamdi/)
+Java · Python · C 
